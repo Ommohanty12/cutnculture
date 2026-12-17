@@ -5,7 +5,7 @@ export const SALON_INFO = {
   scriptTagline: 'Style Speaks Before You Do.',
   isDemo: true,
   demoNotice:
-    'Interactive Demo Website — Service rates and online slot booking shown here are sample previews. Call the salon directly to confirm current pricing and walk-in availability.',
+    ' Interactive Demo Website — Service rates and online slot booking shown here are sample previews. Call the salon directly to confirm current pricing and walk-in availability.',
   address: {
     short: 'Dimna Road, Mango, Jamshedpur',
     full: 'Teachers Colony, Murti Line, Dimna Road, Mango, Jamshedpur, Jharkhand 831012',
